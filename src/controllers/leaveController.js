@@ -2,7 +2,7 @@ const { LeaveRequest, User } = require('../models');
 const ApiResponse = require('../utils/responseHelper');
 const logger = require('../utils/logger');
 const { uploadImage, deleteImage } = require('../config/cloudinary');
-const notificationService = require('../services/notificationService');
+const notificationService = require('../services/NotificationService');
 
 // Apply for leave
 const applyLeave = async (req, res) => {

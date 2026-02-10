@@ -2,7 +2,7 @@ const { Complaint, User } = require('../models');
 const ApiResponse = require('../utils/responseHelper');
 const logger = require('../utils/logger');
 const { uploadImage, deleteImage } = require('../config/cloudinary');
-const notificationService = require('../services/notificationService');
+const notificationService = require('../services/NotificationService');
 
 // Create new complaint
 const createComplaint = async (req, res) => {
